@@ -9,7 +9,7 @@ Table of Contents:
 
 ### 1000 Causes
 1. When first running SoundNabber, you will be asked to fill out the missing items from `sn_config.json`. When reaching the "SoundCloud Developer ID" question, if you enter an invalid ID as per `validateClientId(cid)` you will reach this error. (Unknown ClientID)
-2. If SoundNabber receives a "HTTP 403 Access Forbidden" error on any links, this error will be thrown. (Invalid ClientID)
+2. If SoundNabber receives a "HTTP 401 Unauthorized" error on any links, this error will be thrown. (Invalid ClientID)
 
 ### 1000 Fixes
 This issue can be fixed by:
