@@ -1,7 +1,7 @@
 # Error Codes
 This page contains all the error codes that can be found within SoundNabber.
 
-Table Of Contents:
+Table of Contents:
 - [1000](#1000)
 
 ## 1000
