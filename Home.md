@@ -1,0 +1,2 @@
+# SoundNabber Wiki
+Within this Wiki, you'll find information on the error codes that may be spat out by SoundNabber (SN). SN is made to be volatile, so one *significant* error will break execution, until the error has been fixed. For example, being unable to find a playlist will break execution, whereas, the inability to find a track's stream URL will allow SN to continue; this error doesn't break the package.
